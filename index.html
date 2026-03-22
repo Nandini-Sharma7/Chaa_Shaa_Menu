@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chaa Shaa Menu</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f5f7fa;
+    scroll-behavior: smooth;
+}
+
+/* HEADER */
+header {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    animation: fadeDown 1s ease;
+}
+
+header img {
+    width: 80px;
+    margin-bottom: 10px;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+/* CHAA SHAA COLORS */
+.chaa {
+    color: #ff4b8b;
+    text-shadow: 0 0 8px #ff4b8b;
+}
+
+.shaa {
+    color: #3ca2d1;
+    text-shadow: 0 0 8px #3ca2d1;
+}
+
+header p {
+    opacity: 0.9;
+}
+
+/* CONTAINER */
+.container {
+    padding: 20px;
+}
+
+/* SECTION CARD */
+.section1, .section2, .section3, .section4 {
+    background: white;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    animation: fadeUp 0.8s ease;
+    transition: transform 0.3s;
+}
+
+.section1:hover,
+.section2:hover,
+.section3:hover,
+.section4:hover {
+    transform: translateY(-5px);
+}
+
+.section1 h2 { color: #ff4b8b; border-bottom: 2px solid #eee; }
+.section2 h2 { color: #3ca2d1; border-bottom: 2px solid #eee; }
+.section3 h2 { color: rgb(204, 207, 24); border-bottom: 2px solid #eee; }
+.section4 h2 { color: #f0850b; border-bottom: 2px solid #eee; }
+
+.section1 h2, .section2 h2, .section3 h2, .section4 h2 {
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+}
+
+/* ITEMS */
+.item {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px dashed #ddd;
+    transition: 0.2s;
+}
+
+.item:hover {
+    transform: scale(1.02);
+}
+
+.price {
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+/* ANIMATIONS */
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    header h1 { font-size: 22px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwer5pFMoTYq38ZX95I9W-WnADrjsRL1wITrPQdarAyOZCWmcPBZbg5nMigl7FYeFl0rBTq8jqGV0LSVGOsJ8oHTXMLGc-mCJzK49ZPIPR6bdo2wq6r_Fi0QKG5LdsL4aIdiFn-8E=w141-h101-n-k-no-nu" alt="logo">
+    
+    <h1>
+        ☕ <span class="chaa">CHAA</span> 
+        <span class="shaa">SHAA</span>
+    </h1>
+    
+    <p>Premium Digital Menu</p>
+</header>
+
+<div class="container">
+
+<div class="section1">
+<h2>CHAA - SHAA ⬇</h2>
+<div class="item"><span>Plain Chaa</span><span class="price">40/-</span></div>
+<div class="item"><span>Adrak Wali Chaa</span><span class="price">50/-</span></div>
+<div class="item"><span>Adrak & Elaichi</span><span class="price">70/-</span></div>
+<div class="item"><span>Laung & Elaichi</span><span class="price">70/-</span></div>
+<div class="item"><span>Dudh Patti</span><span class="price">80/-</span></div>
+
+<div class="item"><span>Masala / Ajwain / Elaichi</span><span class="price">60/-</span></div>
+<div class="item"><span>Laung / Sonf / Kaalimirch</span><span class="price">60/-</span></div>
+<div class="item"><span>Mulethi / Namak / Daalchini</span><span class="price">60/-</span></div>
+<div class="item"><span>Pudina / Tulsi</span><span class="price">60/-</span></div>
+
+<div class="item"><span>Jaggery Tea</span></div>
+<div class="item"><span>Gudh Adrak Tea / Gudh Elaichi</span><span class="price">70/-</span></div>
+<div class="item"><span>Gudh + Adrak + Elaichi</span><span class="price">80/-</span></div>
+<div class="item"><span>Gudh & Masala</span><span class="price">70/-</span></div>
+
+<div class="item"><span>Black Tea With Honey / Lemon / Ice Tea</span><span class="price">70/-</span></div>
+
+<div class="item"><span>Ayurvedic Tea, Soda Ice Tea, Green Tea, Black Tea</span><span class="price">70/-</span></div>
+<div class="item"><span>Ice Tea With Honey, Ice Tea With Lemon</span><span class="price">70/-</span></div>
+<div class="item"><span>Ginger Lemon Honey</span><span class="price">80/-</span></div>
+
+<div class="item"><span>Special Tea</span></div>
+<div class="item"><span>Modi Tea / Kharaab Tea / Kesar Badaam</span><span class="price">90/-</span></div>
+<div class="item"><span>Chaafee</span><span class="price">100/-</span></div>
+</div>
+
+<div class="section1">
+<h2>COFFEE - SHOFFEE ⬇</h2>
+<div class="item"><span>Black Coffee</span><span class="price">60/-</span></div>
+<div class="item"><span>Desi Hot Coffee</span><span class="price">70/-</span></div>
+<div class="item"><span>Chocolate Hot Coffee</span><span class="price">90/-</span></div>
+<div class="item"><span>Cold Coffee</span><span class="price">90/-</span></div>
+<div class="item"><span>Chocolate Cold Coffee</span><span class="price">110/-</span></div>
+<div class="item"><span>Chaafee</span><span class="price">100/-</span></div>
+<div class="item"><span>Black Iced Coffee</span><span class="price">100/-</span></div>
+</div>
+
+<div class="section1">
+<h2>DHUDH - SHUDH ⬇</h2>
+<div class="item"><span>Plain Milk</span><span class="price">60/-</span></div>
+<div class="item"><span>Elaichi / Adrak / Gudh</span><span class="price">80/-</span></div>
+<div class="item"><span>Masala / chocolate / Sonf</span><span class="price">80/-</span></div>
+<div class="item"><span>Kesar / Badaam / Haldi</span><span class="price">80/-</span></div>
+</div>
+
+
+<div class="section1">
+<h2>SHAKE - WAKE ⬇</h2>
+<div class="item"><span>Rooh Afza Milk Shake</span><span class="price">80/-</span></div>
+<div class="item"><span>Dudh Soda</span><span class="price">80/-</span></div>
+<div class="item"><span>Banana / Mango / Kiwi</span><span class="price">90/-</span></div>
+<div class="item"><span>Chocolate / Vanilla / Elaichi</span><span class="price">90/-</span></div>
+<div class="item"><span>Strawberry / Black Current</span><span class="price">90/-</span></div>
+<div class="item"><span>Butterscotch</span><span class="price">90/-</span></div>
+<div class="item"><span>Kesar Badaam</span><span class="price">100/-</span></div>
+<div class="item"><span>Oreo / Kitkat Shake</span><span class="price">110/-</span></div>
+<div class="item"><span>Ice Cream Topping</span><span class="price">30/-</span></div>
+</div>
+
+
+<div class="section1">
+<h2>LASSI - VASSI ⬇</h2>
+<div class="item"><span>Salty</span><span class="price">50/-</span></div>
+<div class="item"><span>Sweet</span><span class="price">60/-</span></div>
+<div class="item"><span>Rooh Afza</span><span class="price">80/-</span></div>
+</div>
+
+
+<div class="section2">
+<h2>THANDA - SHANDA ⬇</h2>
+<div class="item"><span>Water Bottle</span><span class="price">20/-</span></div>
+<div class="item"><span>Cold Drink</span><span class="price">40/-</span></div>
+<div class="item"><span>Fruit Beer (Apple, Blueberry, Pineapple)</span><span class="price">40/-</span></div>
+<div class="item"><span>Lemonade</span><span class="price">50/-</span></div>
+<div class="item"><span>Soda Lemonade</span><span class="price">60/-</span></div>
+<div class="item"><span>Rooh Afza Lemonade</span><span class="price">60/-</span></div>
+<div class="item"><span>Soda Rooh Afza Lemonade</span><span class="price">70/-</span></div>
+<div class="item"><span>Mix Fruit Juice</span><span class="price">90/-</span></div>
+<div class="item"><span>Chusta</span><span class="price">50/-</span></div>
+<div class="item"><span>Rooh Afza</span><span class="price">60/-</span></div>
+</div>
+
+
+<div class="section2">
+<h2>MOCKTAIL - SHOCKTAIL ⬇</h2>
+<div class="item"><span>Virgin Mojito</span><span class="price">80/-</span></div>
+<div class="item"><span>Bubbly Blueberry / Pineapple Hop</span><span class="price">90/-</span></div>
+<div class="item"><span>Appletini / Guava Mojito</span><span class="price">90/-</span></div>
+<div class="item"><span>Orange Slush / Kiwi Slush / Ginger Ale</span><span class="price">90/-</span></div>
+<div class="item"><span>Strawberry Mojito</span><span class="price">90/-</span></div>
+</div>
+
+
+<div class="section2">
+<h2>PARONTHE - SHARONTHE ⬇</h2>
+<div class="item"><span>Plain / Ajwain Parantha</span><span class="price">50/-</span></div>
+<div class="item"><span>Pyaaz / Gobi Parantha</span><span class="price">60/-</span></div>
+<div class="item"><span>Crispy Missi Parantha / Aloo Pyaaz</span><span class="price">60/-</span></div>
+<div class="item"><span>Mix Parantha / Paneer Parantha</span><span class="price">80/-</span></div>
+<div class="item"><span>Cheese Parantha</span><span class="price">80/-</span></div>
+</div>
+
+
+<div class="section2">
+<h2>MAGGI - SHAGGI ⬇</h2>
+<div class="item"><span>Plain Maggi</span><span class="price">60/-</span></div>
+<div class="item"><span>Onion Maggi</span><span class="price">60/-</span></div>
+<div class="item"><span>Vegetable Maggi</span><span class="price">70/-</span></div>
+<div class="item"><span>Corn Maggi</span><span class="price">70/-</span></div>
+<div class="item"><span>Corn Mushroom Maggi</span><span class="price">90/-</span></div>
+<div class="item"><span>Mushroom Maggi</span><span class="price">80/-</span></div>
+<div class="item"><span>Schezwan Maggi</span><span class="price">90/-</span></div>
+<div class="item"><span>Paneer Maggi</span><span class="price">90/-</span></div>
+<div class="item"><span>Extra Cheese</span><span class="price">20/-</span></div>
+<div class="item"><span>Chaa-Shaa Special Maggi</span><span class="price">100/-</span></div>
+<div class="item"><span>Paneer Tikaa Maggi</span><span class="price">120/-</span></div>
+<div class="item"><span>Ghotala Maggi</span><span class="price">120/-</span></div>
+<div class="item"><span>Mix Maggi</span><span class="price">120/-</span></div>
+</div>
+
+
+<div class="section2">
+<h2>PIZZA - VIZZA ⬇</h2>
+<div class="item"><span></span><span class="price">Regular | Large</span></div>
+<div class="item"><span>Cheese Pizza</span><span class="price">200/- | 270/-</span></div>
+<div class="item"><span>Double Cheese Pizza</span><span class="price">220/- | 300/-</span></div>
+<div class="item"><span>Corn Pizza</span><span class="price">240/- | 320/-</span></div>
+<div class="item"><span>Mushroom Pizza</span><span class="price">240/- | 320/-</span></div>
+<div class="item"><span>Corn Mushroom Pizza</span><span class="price">270/- | 340/-</span></div>
+<div class="item"><span>Vegetable Pizza</span><span class="price">270/- | 340/-</span></div>
+<div class="item"><span>Paneer Tikka Pizza</span><span class="price">300/- | 370/-</span></div>
+<div class="item"><span>Chaa Shaa Spl. Pizza</span><span class="price">320/- | 400/-</span></div>
+<div class="item"><span>Extra Cheese</span><span class="price">30/- | 50/-</span></div>
+</div>
+
+
+<div class="section3">
+<h2>BURGER - SHARGAR ⬇</h2>
+<div class="item"><span>Aloo Tikki Burger</span><span class="price">60/-</span></div>
+<div class="item"><span>Double Aloo Tikki</span><span class="price">90/-</span></div>
+<div class="item"><span>Grilled Aloo Tikki</span><span class="price">70/-</span></div>
+<div class="item"><span>Noodle Burger</span><span class="price">90/-</span></div>
+<div class="item"><span>Vegetable Burger</span><span class="price">80/-</span></div>
+<div class="item"><span>Paneer Tikka Burger</span><span class="price">100/-</span></div>
+<div class="item"><span>Mushroom Corn Burger</span><span class="price">100/-</span></div>
+<div class="item"><span>Pizza Burger</span><span class="price">100/-</span></div>
+</div>
+
+
+<div class="section3">
+<h2>PASTA - VASTA ⬇</h2>
+<div class="item"><span>Red Sauce Pasta</span><span class="price">190/-</span></div>
+<div class="item"><span>White Sauce Pasta</span><span class="price">200/-</span></div>
+<div class="item"><span>Mix Sauce Pasta</span><span class="price">220/-</span></div>
+<div class="item"><span>Paneer Tikka Pasta</span><span class="price">240/-</span></div>
+<div class="item"><span>Special Mix Pasta</span><span class="price">270/-</span></div>
+<div class="item"><span>Schezwan Pasta</span><span class="price">220/-</span></div>
+<div class="item"><span>Extra Topping</span><span class="price">20/-</span></div>
+</div>
+
+
+<div class="section3">
+<h2>FRIES - SHRIES ⬇</h2>
+<div class="item"><span>Smilies(6 Pcs)</span><span class="price">90/-</span></div>
+<div class="item"><span>French Fries Salty</span><span class="price">100/-</span></div>
+<div class="item"><span>Masala French Fries</span><span class="price">120/-</span></div>
+<div class="item"><span>Peri Peri Fries</span><span class="price">120/-</span></div>
+<div class="item"><span>French Fries With Sauces</span><span class="price">140/-</span></div>
+<div class="item"><span>Cheese Masala Fries</span><span class="price">140/-</span></div>
+<div class="item"><span>Loaded Fries</span><span class="price">180/-</span></div>
+</div>
+
+
+<div class="section3">
+<h2>WRAP - SHAP ⬇</h2>
+<div class="item"><span>Aloo Tikki Wrap</span><span class="price">140/-</span></div>
+<div class="item"><span>Vegetable Wrap</span><span class="price">160/-</span></div>
+<div class="item"><span>Schezwan Wrap</span><span class="price">170/-</span></div>
+<div class="item"><span>Corn Mushroom Wrap</span><span class="price">160/-</span></div>
+<div class="item"><span>Paneer Tikka Wrap</span><span class="price">160/-</span></div>
+<div class="item"><span>Special Wrap</span><span class="price">180/-</span></div>
+</div>
+
+<div class="section3">
+<h2>BREAD - SHREAD ⬇</h2>
+<div class="item"><span>Bun Makkhan</span><span class="price">50/-</span></div>
+<div class="item"><span>Bun Makkhan Jam</span><span class="price">60/-</span></div>
+<div class="item"><span>Bun Jam</span><span class="price">50/-</span></div>
+<div class="item"><span>Bread Butter</span><span class="price">50/-</span></div>
+<div class="item"><span>Cheese Bun</span><span class="price">80/-</span></div>
+<div class="item"><span>Cheese Garlic Bread</span><span class="price">120/-</span></div>
+<div class="item"><span>Extra Topping</span><span class="price">20/-</span></div>
+</div>
+
+<div class="section3">
+<h2>TOAST - VOAST ⬇</h2>
+<div class="item"><span>Bread Butter Toast</span><span class="price">50/-</span></div>
+<div class="item"><span>Bread Jam Toast</span><span class="price">60/-</span></div>
+<div class="item"><span>Cheese Toast</span><span class="price">90/-</span></div>
+<div class="item"><span>Cheese Corn Toast</span><span class="price">100/-</span></div>
+<div class="item"><span>Cheese Garlic Toast</span><span class="price">100/-</span></div>
+<div class="item"><span>Cheese Mushroom Toast</span><span class="price">120/-</span></div>
+<div class="item"><span>Vegetable Toast</span><span class="price">120/-</span></div>
+<div class="item"><span>Paneer Tikka Toast</span><span class="price">140/-</span></div>
+<div class="item"><span>Chaa-Shaa Special Toast</span><span class="price">160/-</span></div>
+<div class="item"><span>Extra Cheese</span><span class="price">20/-</span></div>
+</div>
+
+<div class="section4">
+<h2>SANDWICH - WANDWICH ⬇</h2>
+<div class="item"><span>Potato Sandwich</span><span class="price">100/-</span></div>
+<div class="item"><span>Potato Corn Sandwich</span><span class="price">120/-</span></div>
+<div class="item"><span>Corn Sandwich</span><span class="price">120/-</span></div>
+<div class="item"><span>Vegetable Sandwich</span><span class="price">120/-</span></div>
+<div class="item"><span>Corn Mushroom Sandwich</span><span class="price">120/-</span></div>
+<div class="item"><span>Mushroom Sandwich</span><span class="price">120/-</span></div>
+<div class="item"><span>Paneer Tikka Sandwich</span><span class="price">150/-</span></div>
+<div class="item"><span>Cheese Sandwich</span><span class="price">150/-</span></div>
+<div class="item"><span>Club Sandwich</span><span class="price">160/-</span></div>
+<div class="item"><span>Bombay Sandwich</span><span class="price">170/-</span></div>
+<div class="item"><span>Angara Sandwich</span><span class="price">160/-</span></div>
+<div class="item"><span>Extra Cheese</span><span class="price">30/-</span></div>
+</div>
+
+<div class="section4">
+<h2>SOUP - VOUP ⬇</h2>
+<div class="item"><span>Tomato</span><span class="price">80/-</span></div>
+<div class="item"><span>Mixed Vegetable</span><span class="price">90/-</span></div>
+<div class="item"><span>Manchow</span><span class="price">90/-</span></div>
+</div>
+
+<div class="section4">
+<h2>CHINESE - VAYENIES ⬇</h2>
+<div class="item"><span>Noodles</span><span class="price">140/-</span></div>
+<div class="item"><span>Steam Momos (6 Pcs)</span><span class="price">100/-</span></div>
+<div class="item"><span>Crunchy Fried Momos (6 Pcs)</span><span class="price">110/-</span></div>
+<div class="item"><span>Crunchy Spring Roll</span><span class="price">120/-</span></div>
+</div>
+
+<div class="section4">
+<h2>HALKA - PHULKA ⬇</h2>
+<div class="item"><span>Mathhi (2 Pcs)</span><span class="price">40/-</span></div>
+<div class="item"><span>Poha</span><span class="price">80/-</span></div>
+<div class="item"><span>Poha With Peanuts</span><span class="price">100/-</span></div>
+<div class="item"><span>Veg. Poha</span><span class="price">120/-</span></div>
+<div class="item"><span>Sweet Corn</span><span class="price">70/-</span></div>
+<div class="item"><span>Masala Sweet Corn</span><span class="price">80/-</span></div>
+<div class="item"><span>Cookies (6 Pcs)</span><span class="price">50/-</span></div>
+</div>
+
+
+<div class="section4">
+<h2>MITHA - SHITHA ⬇</h2>
+<div class="item"><span>Brownie</span><span class="price">80/-</span></div>
+<div class="item"><span>Brownie With Ice Cream</span><span class="price">100/-</span></div>
+<div class="item"><span>Vanilla Ice Cream</span><span class="price">80/-</span></div>
+<div class="item"><span>Vanilla Ice Cream With Chocolate</span><span class="price">100/-</span></div>
+<div class="item"><span>Hot Chocolate</span><span class="price">100/-</span></div>
+</div>
+
+</div>
+
+<footer>
+    <p>© 2026 Chaa Shaa Café | Made with ❤️</p>
+    <p>📞 Contact for QR Menu: <a href="tel:7696978239">7696978239</a></p>
+</footer>
+
+</body>
+</html>
+
+
+
+
+
